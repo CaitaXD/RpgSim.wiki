@@ -7,7 +7,7 @@
 
 [Parsing from Json]( https://github.com/CaitaXD/RpgSim/wiki/JArrayDeserializer-Class)
 
-Search algoritm
+[Search algoritm](https://github.com/CaitaXD/RpgSim/wiki/SearchEngine-class)
 
 Movement
 
