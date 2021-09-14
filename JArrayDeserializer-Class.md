@@ -27,7 +27,7 @@ The intended execution will occour, when reading a json file with the following 
   ...
  ]
 ```
-Obs: It is essential to have a field "name" in each item, else the search algoritm will return an Exeption.
+Obs: It is essential to have a field "name" in each item, else the entetie class will return an Exeption.
 
 Obs2: Fields should not be repeated, for a dictionary should not have repeated keys, repeated items should be fine since they are stored on a List.
 
