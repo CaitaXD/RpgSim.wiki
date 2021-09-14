@@ -13,5 +13,4 @@ Movement
 
 Selection
 
-Camera
 
