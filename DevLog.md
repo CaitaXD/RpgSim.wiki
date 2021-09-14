@@ -1,7 +1,7 @@
 # Log 01
 ## Heres a video showing the prototype's current state and working features
 
-[![link text](https://i9.ytimg.com/vi_webp/w3ucRKSPbxQ/mqdefault.webp?v=61404069&sqp=CLyAgYoG&rs=AOn4CLAjOsFI8INy41P_37bz2MYjNnEYwA)](https://www.youtube.com/watch?v=w3ucRKSPbxQ)
+[![link text](https://i.ibb.co/z6vz9sZ/Vtt-b1.png)](https://www.youtube.com/watch?v=w3ucRKSPbxQ)
 
 ### Here are the the code related to the features dysplayed in the video: 
 
