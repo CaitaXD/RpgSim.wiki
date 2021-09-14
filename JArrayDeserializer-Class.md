@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 ```
 
-Since i wanted a way to import data from wildly difrent enteties and have it show up in a single search call i decided to import it from json and stored in to a list wich contains a dictionary<string, string> were the Key is the name of some field and the value is the value of said field. 
+Since i wanted a way to import data from wildly difrent enteties and have it show up in a single search call i decided to import it from json and stored in to a list of dictionary<string, string> were the Key is the name of some field and the value is the value of said field. 
 
 The intended execution will occour, when reading a json file with the following pattern
 
