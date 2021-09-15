@@ -9,7 +9,7 @@
 
 [Search algoritm](https://github.com/CaitaXD/RpgSim/wiki/SearchEngine-class)
 
-Movement
+[Movement](https://github.com/CaitaXD/RpgSim/wiki/WalkingState-class)
 
 Selection
 
